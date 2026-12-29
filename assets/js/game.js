@@ -500,7 +500,7 @@ function handleGamepad(dt) {
     previousShoot = shootPressed;
 
     // Botão Start - índice 9
-    const startPressed = gp.buttons[9]?.pressed ?? false;
+    const startPressed = gp.buttons[11]?.pressed ?? false;
 
     if (startPressed && !previousStart) {
 
